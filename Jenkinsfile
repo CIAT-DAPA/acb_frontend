@@ -51,8 +51,8 @@ pipeline {
                         npm install
                         npm run build
                         cd /var/www/docs/bulletin_builder/acb_frontend
-                        pm2 stop bulletin_builder_frontend || pm2 delete bulletin_builder_frontend
-                        pm2 start ecosystem.config.js
+                        sudo systemctl stop aclimate_bulletin.service
+                        sudo systemctl start aclimate_bulletin.service
                     """
                 }
             }
